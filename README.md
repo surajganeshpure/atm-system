@@ -1,16 +1,99 @@
-# React + Vite
+# 🏧 ATM System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive ATM System built using React.js and Vite. This project simulates basic ATM operations with a clean user interface and real-time balance updates.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live ATM System](https://atm-system-wine.vercel.app/)
 
-## React Compiler
+## 📌 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The ATM System is a frontend-based demo application that allows users to perform basic banking operations such as checking balance, adding credit, withdrawing money, and updating the balance.
 
-## Expanding the ESLint configuration
+It provides a simple banking interface with transaction messages and input validation.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 💰 Check Available Balance
+- 💳 Credit Amount
+- 💸 Withdraw Amount
+- 🔄 Update Balance
+- ⚠️ Amount Validation
+- 🚫 Insufficient Balance Validation
+- ⏱️ Automatic Message Clearing
+- 🔐 Exit and Restart ATM System
+- 📱 Responsive Design
+- 🎨 Interactive UI with Hover Effects
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
+- Vercel
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/surajganeshpure/atm-system.git
+```
+
+### 2. Navigate to Project Folder
+
+```bash
+cd atm-system
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 📂 Project Structure
+
+```text
+atm-system/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## 💡 Initial Demo Balance
+
+₹5,000
+
+**Note:** This is a frontend demo project. Transaction data is maintained in React state and is not connected to a real bank, backend, or database. The balance resets when the page is refreshed.
+
+## 👨‍💻 Author
+
+**Suraj Ganeshpure**
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
